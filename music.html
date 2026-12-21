@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Melody 🎵</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Our Little World 💙</div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="countdown.html">Birthday</a>
+            <a href="story.html">Our Story</a>
+            <a href="gallery.html">Gallery</a>
+        </div>
+    </nav>
+
+    <section class="music-page">
+
+        <div class="music-heading">
+            <p class="small-title">✨ EVERY MEMORY HAS A MELODY ✨</p>
+
+            <h1>Our Little <span>Melody</span></h1>
+
+            <p>
+                Some songs are not just music.
+                They are memories, feelings and moments. 💙
+            </p>
+        </div>
+
+        <div class="music-player">
+
+            <div class="music-art">
+                <div class="music-disc" id="musicDisc">
+                    💙
+                </div>
+            </div>
+
+            <h2 id="songTitle">Our Special Song</h2>
+
+            <p id="artistName">A melody made for you</p>
+
+            <div class="visualizer" id="visualizer">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <audio id="audioPlayer" src="music/oursong.mp3"></audio>
+
+            <div class="music-progress">
+                <span id="currentTime">0:00</span>
+
+                <input type="range" id="progressBar"
+                    value="0" min="0" max="100">
+
+                <span id="duration">0:00</span>
+            </div>
+
+            <div class="music-controls">
+
+                <button id="restartButton">⏮</button>
+
+                <button id="playButton" class="play-button">
+                    ▶
+                </button>
+
+                <button id="muteButton">🔊</button>
+
+            </div>
+
+            <p class="music-note">
+                aval engu vittu sendralo angae thodangi onai kadhal seivan. 💗
+            </p>
+
+        </div>
+
+        <div class="music-footer">
+            <a href="surprises.html" class="enter-button">
+                Discover Little Secrets 🎁
+            </a>
+        </div>
+
+    </section>
+
+    <script src="music.js"></script>
+
+</body>
+</html>
